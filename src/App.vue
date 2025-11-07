@@ -2,7 +2,7 @@
  * @Author: xixiao
  * @Date: 2025-10-30 11:25:11
  * @LastEditors: xixiao
- * @LastEditTime: 2025-10-30 16:42:43
+ * @LastEditTime: 2025-11-07 18:15:43
  * @FilePath: /galaxy_alliance/src/App.vue
  * @Description: 
  * @Hint: 
@@ -27,20 +27,17 @@ import Index from './components/Index.vue'
 body {
   margin: 0;
   padding: 0;
-  background-color: #f5f5f5;
+  background-color: #F1F5F8;
   width: 100%;
+  height: 100%;
   max-width: 100vw;
-  height: 100vh;
   overflow: hidden;
-  position: fixed;
-  top: 0;
-  left: 0;
 }
 
 #app {
   width: 100%;
   max-width: 100vw;
-  height: 100vh;
+  height: 100%;
   overflow-y: auto;
   overflow-x: hidden;
   scrollbar-width: none; /* Firefox */
@@ -55,6 +52,7 @@ body {
 html {
   overflow: hidden;
   width: 100%;
+  height: 100%;
   max-width: 100vw;
 }
 </style>

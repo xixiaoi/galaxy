@@ -153,7 +153,7 @@ const hasMultipleActivities = computed(() => activities.value.length > 1)
 .home-container {
   width: 100%;
   max-width: 100vw;
-  min-height: 100vh;
+  min-height: 100%;
   background: linear-gradient(180deg, #DAE4F5 11%, #F7FAFC 32%, #F1F5F8 100%);
   padding: clamp(12px, 3vw, 20px);
   padding-bottom: clamp(40px, 8vw, 60px);
